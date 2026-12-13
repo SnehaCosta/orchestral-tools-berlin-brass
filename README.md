@@ -69,3 +69,4 @@ CC1 drives dynamic crossfades and CC11 shapes expression, so any breath controll
 Berlin Brass is a product of Orchestral Tools and runs inside Native Instruments Kontakt. Kontakt, Native Instruments, and Orchestral Tools are trademarks of their respective owners.
 
 <!-- m:5799cbcf07 -->
+
